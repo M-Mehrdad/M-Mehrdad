@@ -46,7 +46,7 @@ I'm at the start of my open-source journey: learning fast, building real project
 ## Connect
 
 - 📧 **Email:** [Mehrdad.Work.Dev@gmail.com](mailto:Mehrdad.Work.Dev@gmail.com)
-- 💬 **Telegram:** coming soon — work account
+- 💬 **Telegram:** [@MehrdadWorkDev](https://t.me/MehrdadWorkDev)
 - 🐙 **GitHub:** [@M-Mehrdad](https://github.com/M-Mehrdad)
 
 ---
@@ -66,6 +66,6 @@ I'm at the start of my open-source journey: learning fast, building real project
 
 **در حال ساختن:** ابزارهای هوش مصنوعی که ایده را به واقعیت تبدیل می‌کنند.
 
-**ارتباط:** ایمیل: [Mehrdad.Work.Dev@gmail.com](mailto:Mehrdad.Work.Dev@gmail.com) — تلگرام کاری به‌زودی اضافه می‌شود.
+**ارتباط:** ایمیل: [Mehrdad.Work.Dev@gmail.com](mailto:Mehrdad.Work.Dev@gmail.com) — تلگرام: [@MehrdadWorkDev](https://t.me/MehrdadWorkDev)
 
 </div>
