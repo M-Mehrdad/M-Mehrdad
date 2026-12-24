@@ -21,7 +21,7 @@ I'm **Mehrdad** — a freelance vibe coder and Python & AI developer. I turn ide
 
 I'm at the start of my open-source journey: learning fast, building real projects in public, and sharing them here as they grow.
 
-- 🧠 **Idea-driven** — if I can imagine it, I want to build it
+- 🧠 **Creative Visionary** — A mind full of ideas.
 - 🐍 **Python** — 60-hour certified course + hands-on projects
 - 🤖 **AI-native** — I build with LLMs and AI tools every day
 - 🌱 **Always learning** — every project teaches me something new
@@ -59,7 +59,7 @@ I'm at the start of my open-source journey: learning fast, building real project
 
 در ابتدای مسیر اوپن‌سورسم: سریع یاد می‌گیرم، پروژه‌های واقعی می‌سازم و همه را همین‌جا به اشتراک می‌گذارم.
 
-- 🧠 **ایده‌محور** — هر چیزی که تصور کنم، دنبال ساختنش می‌روم
+- 🧠 **خلاقی آینده‌نگر** — ذهنی سرشار از ایده.
 - 🐍 **پایتون** — مدرک دورهٔ ۶۰ ساعته + پروژه‌های عملی
 - 🤖 **AI-native** — هر روز با LLMها و ابزارهای هوش مصنوعی می‌سازم
 - 🌱 **در حال یادگیری** — هر پروژه چیز تازه‌ای یادم می‌دهد
